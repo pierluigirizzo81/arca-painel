@@ -1,26 +1,26 @@
 window.ARCA_COTACOES = {
- "generated": "15/12/2026 23:07 UTC",
+ "generated": "16/12/2026 03:31 UTC",
  "destaques": [
   {
    "id": "usd",
    "rotulo": "Dólar (USD/BRL)",
-   "price": 5.78,
-   "change": 0.63,
+   "price": 5.785,
+   "change": 0.27,
    "currency": "BRL"
   },
   {
    "id": "eur",
    "rotulo": "Euro (EUR/BRL)",
-   "price": 6.2278,
-   "change": 0.58,
+   "price": 6.2141,
+   "change": 0.36,
    "currency": "BRL"
   },
   {
    "id": "btc",
    "rotulo": "Bitcoin (BTC/BRL)",
    "currency": "BRL",
-   "price": 259258.02,
-   "change": -1.22
+   "price": 258381.13,
+   "change": -2.0
   }
  ],
  "assets": [
@@ -28,131 +28,131 @@ window.ARCA_COTACOES = {
    "tipo": "acao",
    "ticker": "AZZA3",
    "nome": "Azzas 2154",
-   "price": 14.27,
-   "change": 2.44,
+   "price": 13.93,
+   "change": 0.07,
    "currency": "BRL",
-   "pvp": 0.35,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.36,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
    "ticker": "SOJA3",
    "nome": "Boa Safra Sementes",
-   "price": 4.06,
-   "change": -3.1,
+   "price": 4.19,
+   "change": -0.24,
    "currency": "BRL",
-   "pvp": 0.43,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.42,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_br",
    "ticker": "BOVA11",
    "nome": "iShares Ibovespa",
-   "price": 160.3,
-   "change": -0.74,
+   "price": 161.5,
+   "change": -0.72,
    "currency": "BRL",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "HGLG11",
    "nome": "CSHG Logística",
-   "price": 142.7,
-   "change": 0.59,
+   "price": 141.86,
+   "change": 1.51,
    "currency": "BRL",
    "pvp": 0.86,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "BTHF11",
    "nome": "BTHF11",
-   "price": 7.73,
-   "change": -1.78,
+   "price": 7.87,
+   "change": -0.13,
    "currency": "BRL",
-   "pvp": 0.85,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.84,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "XPML11",
    "nome": "XP Malls",
-   "price": 85.58,
-   "change": -0.72,
+   "price": 86.2,
+   "change": -0.06,
    "currency": "BRL",
    "pvp": 0.82,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "IRIM11",
    "nome": "Iridium Recebíveis Imobiliários",
-   "price": 53.2,
-   "change": -1.75,
+   "price": 54.15,
+   "change": -0.97,
    "currency": "BRL",
-   "pvp": 0.66,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.65,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "ALZR11",
    "nome": "Alianza Trust Renda Imobiliária",
-   "price": 9.42,
-   "change": -1.46,
+   "price": 9.56,
+   "change": 0.63,
    "currency": "BRL",
-   "pvp": 0.89,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.88,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "KNCR11",
    "nome": "Kinea Rendimentos Imobiliários",
-   "price": 100.19,
-   "change": -1.48,
+   "price": 101.7,
+   "change": 0.39,
    "currency": "BRL",
-   "pvp": 1.0,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.98,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_eua",
    "ticker": "VNQ",
    "nome": "Vanguard Real Estate",
-   "price": 94.62,
-   "change": -0.21,
+   "price": 94.82,
+   "change": -0.04,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_eua",
    "ticker": "VGT",
    "nome": "Vanguard Information Technology",
-   "price": 99.14,
-   "change": -0.72,
+   "price": 99.86,
+   "change": -1.74,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_eua",
    "ticker": "VCLT",
    "nome": "Vanguard Long-Term Corporate Bond",
-   "price": 70.4,
-   "change": 0.04,
+   "price": 70.37,
+   "change": 0.26,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_eua",
    "ticker": "IAU",
    "nome": "iShares Gold Trust",
-   "price": 69.57,
-   "change": 1.16,
+   "price": 68.77,
+   "change": -1.59,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
@@ -162,7 +162,7 @@ window.ARCA_COTACOES = {
    "change": -0.0,
    "currency": "EUR",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
@@ -172,7 +172,7 @@ window.ARCA_COTACOES = {
    "change": 0.02,
    "currency": "EUR",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
@@ -182,67 +182,67 @@ window.ARCA_COTACOES = {
    "change": 0.0,
    "currency": "EUR",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
    "ticker": "CSPX.L",
    "nome": "iShares Core S&P 500 UCITS",
-   "price": 751.85,
-   "change": -1.64,
+   "price": 764.42,
+   "change": -0.67,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
    "ticker": "VWRA.L",
    "nome": "Vanguard FTSE All-World UCITS",
-   "price": 174.08,
-   "change": -1.52,
+   "price": 176.76,
+   "change": -0.72,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
    "ticker": "EQQQ.L",
    "nome": "Invesco EQQQ Nasdaq-100 UCITS",
-   "price": 495.31,
-   "change": -1.21,
+   "price": 501.37,
+   "change": 0.15,
    "currency": "GBP",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
    "ticker": "LQDA.L",
    "nome": "iShares $ Corporate Bond UCITS",
-   "price": 6.197,
-   "change": -0.1,
+   "price": 6.203,
+   "change": -0.06,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
    "ticker": "BBAS3",
    "nome": "Banco do Brasil ON",
-   "price": 14.93,
-   "change": -0.93,
+   "price": 15.07,
+   "change": -1.5,
    "currency": "BRL",
-   "pvp": 0.48,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.47,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
    "ticker": "SAPR4",
    "nome": "Sanepar PN",
-   "price": 6.59,
-   "change": 1.54,
+   "price": 6.49,
+   "change": 1.88,
    "currency": "BRL",
-   "pvp": 0.79,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.8,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
@@ -252,57 +252,57 @@ window.ARCA_COTACOES = {
    "change": 0.0,
    "currency": "BRL",
    "pvp": 2.24,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
    "ticker": "ITSA4",
    "nome": "Itaúsa PN",
-   "price": 12.43,
-   "change": -1.58,
+   "price": 12.63,
+   "change": -1.41,
    "currency": "BRL",
-   "pvp": 1.45,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 1.42,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
    "ticker": "JHSF3",
    "nome": "JHSF Participações",
-   "price": 9.41,
-   "change": -2.18,
+   "price": 9.62,
+   "change": -0.31,
    "currency": "BRL",
-   "pvp": 0.84,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.82,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
    "ticker": "PRIO3",
    "nome": "PRIO ON",
-   "price": 54.33,
-   "change": -2.46,
+   "price": 55.7,
+   "change": 1.14,
    "currency": "BRL",
-   "pvp": 1.58,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 1.54,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "acao",
    "ticker": "WFCO34",
    "nome": "Wells Fargo (BDR)",
-   "price": 106.64,
-   "change": 0.6,
+   "price": 106.0,
+   "change": -4.5,
    "currency": "BRL",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_br",
    "ticker": "AUVP11",
    "nome": "BTG Teva AUVP Ações Fundamentos",
-   "price": 114.58,
-   "change": -1.16,
+   "price": 115.93,
+   "change": -0.74,
    "currency": "BRL",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_br",
@@ -312,97 +312,97 @@ window.ARCA_COTACOES = {
    "change": -0.87,
    "currency": "BRL",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "CPTS11",
    "nome": "Capitânia Securities II",
-   "price": 6.4,
-   "change": -3.76,
+   "price": 6.65,
+   "change": -1.04,
    "currency": "BRL",
-   "pvp": 0.79,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.76,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "VISC11",
    "nome": "Vinci Shopping Centers",
-   "price": 97.14,
-   "change": -0.41,
+   "price": 97.54,
+   "change": -0.32,
    "currency": "BRL",
    "pvp": 0.83,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "RECR11",
    "nome": "REC Recebíveis Imobiliários",
-   "price": 62.61,
-   "change": -1.09,
+   "price": 63.3,
+   "change": 0.81,
    "currency": "BRL",
-   "pvp": 0.72,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.71,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "HGRU11",
    "nome": "CSHG Renda Urbana",
-   "price": 112.65,
-   "change": -1.11,
+   "price": 113.91,
+   "change": -0.11,
    "currency": "BRL",
-   "pvp": 0.88,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.87,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "VILG11",
    "nome": "Vinci Logística",
-   "price": 89.22,
-   "change": 1.39,
+   "price": 88.0,
+   "change": 0.25,
    "currency": "BRL",
-   "pvp": 0.81,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.82,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "fii",
    "ticker": "HGRE11",
    "nome": "CSHG Real Estate",
-   "price": 100.35,
-   "change": -2.82,
+   "price": 103.26,
+   "change": -0.36,
    "currency": "BRL",
-   "pvp": 0.69,
-   "at": "15/12/2026 23:07 UTC"
+   "pvp": 0.67,
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_eua",
    "ticker": "VOO",
    "nome": "Vanguard S&P 500",
-   "price": 633.02,
-   "change": -1.25,
+   "price": 641.02,
+   "change": -1.14,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_eua",
    "ticker": "GDX",
    "nome": "VanEck Gold Miners",
-   "price": 76.47,
-   "change": 0.74,
+   "price": 75.91,
+   "change": -3.74,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_eua",
    "ticker": "OGIG",
    "nome": "Global Internet Giants",
-   "price": 44.7508,
-   "change": 0.58,
+   "price": 44.491,
+   "change": -1.06,
    "currency": "USD",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
@@ -412,7 +412,7 @@ window.ARCA_COTACOES = {
    "change": -0.29,
    "currency": "EUR",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
@@ -422,17 +422,17 @@ window.ARCA_COTACOES = {
    "change": 0.14,
    "currency": "EUR",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   {
    "tipo": "etf_irlanda",
    "ticker": "CSX5.L",
    "nome": "iShares Core EURO STOXX 50 UCITS",
-   "price": 235.45,
-   "change": -1.09,
+   "price": 238.05,
+   "change": 0.08,
    "currency": "EUR",
    "pvp": null,
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   }
  ],
  "tesouro": [
@@ -559,250 +559,250 @@ window.ARCA_COTACOES = {
  ],
  "quotes": {
   "AZZA3": {
-   "price": 14.27,
-   "change": 2.44,
+   "price": 13.93,
+   "change": 0.07,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "SOJA3": {
-   "price": 4.06,
-   "change": -3.1,
+   "price": 4.19,
+   "change": -0.24,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "BOVA11": {
-   "price": 160.3,
-   "change": -0.74,
+   "price": 161.5,
+   "change": -0.72,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "HGLG11": {
-   "price": 142.7,
-   "change": 0.59,
+   "price": 141.86,
+   "change": 1.51,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "BTHF11": {
-   "price": 7.73,
-   "change": -1.78,
+   "price": 7.87,
+   "change": -0.13,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "XPML11": {
-   "price": 85.58,
-   "change": -0.72,
+   "price": 86.2,
+   "change": -0.06,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "IRIM11": {
-   "price": 53.2,
-   "change": -1.75,
+   "price": 54.15,
+   "change": -0.97,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "ALZR11": {
-   "price": 9.42,
-   "change": -1.46,
+   "price": 9.56,
+   "change": 0.63,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "KNCR11": {
-   "price": 100.19,
-   "change": -1.48,
+   "price": 101.7,
+   "change": 0.39,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VNQ": {
-   "price": 94.62,
-   "change": -0.21,
+   "price": 94.82,
+   "change": -0.04,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VGT": {
-   "price": 99.14,
-   "change": -0.72,
+   "price": 99.86,
+   "change": -1.74,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VCLT": {
-   "price": 70.4,
-   "change": 0.04,
+   "price": 70.37,
+   "change": 0.26,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "IAU": {
-   "price": 69.57,
-   "change": 1.16,
+   "price": 68.77,
+   "change": -1.59,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "XEON.DE": {
    "price": 151.098,
    "change": -0.0,
    "currency": "EUR",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "CSH2.PA": {
    "price": 110.78,
    "change": 0.02,
    "currency": "EUR",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "IEGE.AS": {
    "price": 99.44,
    "change": 0.0,
    "currency": "EUR",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "CSPX.L": {
-   "price": 751.85,
-   "change": -1.64,
+   "price": 764.42,
+   "change": -0.67,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VWRA.L": {
-   "price": 174.08,
-   "change": -1.52,
+   "price": 176.76,
+   "change": -0.72,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "EQQQ.L": {
-   "price": 495.31,
-   "change": -1.21,
+   "price": 501.37,
+   "change": 0.15,
    "currency": "GBP",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "LQDA.L": {
-   "price": 6.197,
-   "change": -0.1,
+   "price": 6.203,
+   "change": -0.06,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "BBAS3": {
-   "price": 14.93,
-   "change": -0.93,
+   "price": 15.07,
+   "change": -1.5,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "SAPR4": {
-   "price": 6.59,
-   "change": 1.54,
+   "price": 6.49,
+   "change": 1.88,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "FIQE3": {
    "price": 7.02,
    "change": 0.0,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "ITSA4": {
-   "price": 12.43,
-   "change": -1.58,
+   "price": 12.63,
+   "change": -1.41,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "JHSF3": {
-   "price": 9.41,
-   "change": -2.18,
+   "price": 9.62,
+   "change": -0.31,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "PRIO3": {
-   "price": 54.33,
-   "change": -2.46,
+   "price": 55.7,
+   "change": 1.14,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "WFCO34": {
-   "price": 106.64,
-   "change": 0.6,
+   "price": 106.0,
+   "change": -4.5,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "AUVP11": {
-   "price": 114.58,
-   "change": -1.16,
+   "price": 115.93,
+   "change": -0.74,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "DIVD11": {
    "price": 55.85,
    "change": -0.87,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "CPTS11": {
-   "price": 6.4,
-   "change": -3.76,
+   "price": 6.65,
+   "change": -1.04,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VISC11": {
-   "price": 97.14,
-   "change": -0.41,
+   "price": 97.54,
+   "change": -0.32,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "RECR11": {
-   "price": 62.61,
-   "change": -1.09,
+   "price": 63.3,
+   "change": 0.81,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "HGRU11": {
-   "price": 112.65,
-   "change": -1.11,
+   "price": 113.91,
+   "change": -0.11,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VILG11": {
-   "price": 89.22,
-   "change": 1.39,
+   "price": 88.0,
+   "change": 0.25,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "HGRE11": {
-   "price": 100.35,
-   "change": -2.82,
+   "price": 103.26,
+   "change": -0.36,
    "currency": "BRL",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VOO": {
-   "price": 633.02,
-   "change": -1.25,
+   "price": 641.02,
+   "change": -1.14,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "GDX": {
-   "price": 76.47,
-   "change": 0.74,
+   "price": 75.91,
+   "change": -3.74,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "OGIG": {
-   "price": 44.7508,
-   "change": 0.58,
+   "price": 44.491,
+   "change": -1.06,
    "currency": "USD",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "VWCE.DE": {
    "price": 164.52,
    "change": -0.29,
    "currency": "EUR",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "SXRV.DE": {
    "price": 1412.4,
    "change": 0.14,
    "currency": "EUR",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   },
   "CSX5.L": {
-   "price": 235.45,
-   "change": -1.09,
+   "price": 238.05,
+   "change": 0.08,
    "currency": "EUR",
-   "at": "15/12/2026 23:07 UTC"
+   "at": "16/12/2026 03:31 UTC"
   }
  }
 };
